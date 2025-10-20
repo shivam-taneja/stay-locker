@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Stay Locker",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Forces you to stay on a site for a set time, refocusing if you switch tabs.",
   "permissions": [
     "tabs",
@@ -12,6 +12,7 @@
     "service_worker": "background.js"
   },
   "host_permissions": [
-    "*://twitter.com/*"
+    "*://twitter.com/*",
+    "*://x.com/*"
   ]
 }
