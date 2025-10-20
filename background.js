@@ -1,6 +1,6 @@
 // ===== CONFIG (TEST MODE) =====
 const SITE_URL = "https://x.com";
-const LOCK_DURATION = 30 * 1000; // 30 seconds (for testing)
+const LOCK_DURATION = 10 * 1000; // 30 seconds (for testing)
 const OPEN_INTERVAL = 1 * 30 * 1000; // 1 minute (for testing)
 // ===============================
 

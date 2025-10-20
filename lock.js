@@ -1,4 +1,4 @@
-const LOCK_DURATION = 30 * 1000; // match testing duration
+const LOCK_DURATION = 10 * 1000; // match testing duration
 
 // Prevent tab close or reload
 window.onbeforeunload = () => "You have to stay until time is up!";
